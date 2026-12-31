@@ -1,6 +1,6 @@
 # Hi, I'm Lorenzo Pellegrin
 
-MSc in Mechanical Engineering (University of Ferrara) with a BSc in Biomedical Engineering (University of Padua), based in Milan, Italy.
+MSc in Mechanical Engineering (University of Ferrara) with a BSc in Biomedical Engineering (University of Padua).
 I am interested in engineering applied to the biomedical and rehabilitation fields: FEM analysis, vibroacoustics, mechanical design and control systems.
 
 ## Projects
